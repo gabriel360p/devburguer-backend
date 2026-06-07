@@ -1,0 +1,11 @@
+//Aqui a gente está informando os caminhos para os arquivos que são importantes para o banco
+//esse arquivo deve ficar na raíz do projeto
+
+const { resolve } = require('node:path'); //um modulo interno do node para informar caminhos/diretórios
+
+//Dizendo ao sequelizer como ele pode chegar aos dados/arquivos importantes, ele é tipo um 'roteador'
+module.exports = {
+  config: resolve(__dirname, 'src', 'config', 'database.cjs'),
+  'migrations-path': resolve(__dirname, 'src', 'database', 'migrations'),
+  'models-path': resolve(__dirname, 'src', 'app', 'models'),
+};
